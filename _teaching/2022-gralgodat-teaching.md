@@ -1,8 +1,9 @@
 ---
 title: "Tutor for Introduction to Algorithms and Data Structures"
 collection: teaching
-type: "Basic"
+type: "Basic Lecture"
 permalink: /teaching/gralgodat22
 # venue: "Saarland University"
-location: "Saarland University-Germany"
+date: 2023-10-15
+location: "Saarland University, Germany"
 ---
